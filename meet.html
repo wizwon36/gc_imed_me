@@ -206,8 +206,11 @@ function fillVoices() {
   if (!synth) { warn("이 브라우저는 음성 읽기를 지원하지 않습니다. Microsoft Edge에서 열어 주세요."); return; }
   if (!vs.length) { warn("한국어 음성을 찾지 못했습니다. Microsoft Edge에서 열면 자연스러운 한국어 음성(SunHi, InJoon)을 쓸 수 있습니다."); sel.innerHTML = "<option>기본 음성</option>"; return; }
   warn("");
-  sel.innerHTML = vs.map(v => `<option value="${esc(v.name)}">${esc(v.name.replace(/^Microsoft /, ""))}</option>`).join("");
+  const MALE = /injoon|hyunsu|bongjin|gookmin/i, FEMALE = /sunhi|heami|jimin|seohyeon|soonbok|yujin|google/i;
+  const tag = v => MALE.test(v.name) ? "(남) " : FEMALE.test(v.name) ? "(여) " : "";
+  sel.innerHTML = vs.map(v => `<option value="${esc(v.name)}">${esc(tag(v) + v.name.replace(/^Microsoft /, ""))}</option>`).join("");
   if (store.voice && vs.some(v => v.name === store.voice)) sel.value = store.voice;
+  else { const m = vs.find(v => /injoon/i.test(v.name)); if (m) sel.value = m.name; }
 }
 if (synth) { fillVoices(); synth.onvoiceschanged = fillVoices; setTimeout(fillVoices, 600); }
 if (store.rate) $("rate").value = store.rate;
