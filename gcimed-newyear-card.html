@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-2027 GC녹십자아이메드 신년 연하장</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: 고운바탕 (우아한 명조) & Noto Sans KR (깔끔한 고딕) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* 기본 폰트 및 부드러운 렌더링 설정 */
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #081426;
+      color: #f8f5ec;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif-kr {
+      font-family: 'Gowun Batang', serif;
+    }
+
+    /* 네이비 배경 + 전통 청해파(물결) 패턴 */
+    .ecard-bg {
+      background-color: #102340;
+      background-image:
+        radial-gradient(circle at 85% 12%, rgba(235, 120, 68, 0.22) 0%, rgba(16, 35, 64, 0) 36%),
+        linear-gradient(180deg, #0f223d 0%, #163052 50%, #0e1f38 100%);
+      position: relative;
+    }
+
+    /* 은은한 전통 물결 무늬 오버레이 */
+    .wave-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23d8b979' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M0 32a16 16 0 0 1 32 0M32 32a16 16 0 0 1 32 0M-16 16a16 16 0 0 1 32 0M16 16a16 16 0 0 1 32 0M48 16a16 16 0 0 1 32 0'/%3E%3Cpath d='M6 32a10 10 0 0 1 20 0M38 32a10 10 0 0 1 20 0M-10 16a10 10 0 0 1 20 0M22 16a10 10 0 0 1 20 0M54 16a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* 골드 그라데이션 텍스트 */
+    .text-gold-gradient {
+      background: linear-gradient(180deg, #fae7b5 0%, #dfc07c 55%, #b89248 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* 골드 버튼 스타일 */
+    .btn-gold {
+      background: linear-gradient(180deg, #f0d799 0%, #d2ae66 100%);
+      color: #142642;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-gold:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+    .btn-gold:active {
+      transform: translateY(1px);
+    }
+
+    /* 한지 느낌의 편지지 카드 */
+    .hanji-card {
+      background-color: #fbf8f0;
+      background-image: radial-gradient(rgba(184, 146, 72, 0.06) 1px, transparent 0);
+      background-size: 16px 16px;
+      box-shadow: 0 14px 32px rgba(4, 12, 26, 0.45);
+    }
+
+    /* 부드러운 등장 및 부유 애니메이션 */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+    .animate-fade-up-delay-1 {
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out 0.15s forwards;
+    }
+    .animate-fade-up-delay-2 {
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out 0.3s forwards;
+    }
+    .animate-fade-up-delay-3 {
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out 0.45s forwards;
+    }
+    .animate-float {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center sm:py-6 sm:px-4">
+
+  <!-- 모바일 최적화 메인 컨테이너 (모바일 100%, PC에서는 최대 480px 중앙 정렬) -->
+  <main class="ecard-bg w-full max-w-[480px] min-h-screen sm:min-h-0 sm:rounded-2xl overflow-hidden shadow-2xl relative">
+    <!-- 배경 전통 물결 패턴 레이어 -->
+    <div class="wave-pattern absolute inset-0 pointer-events-none"></div>
+
+    <!-- 상단 우측 떠오르는 해 & 전통 구름 장식 (Inline SVG) -->
+    <div class="absolute top-12 right-3 w-28 h-28 pointer-events-none opacity-95 animate-float" aria-hidden="true">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <defs>
+          <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff8c5a" stop-opacity="0.95" />
+            <stop offset="60%" stop-color="#e35d3b" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#e35d3b" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <!-- 해 후광 -->
+        <circle cx="68" cy="48" r="42" fill="url(#sunGlow)" opacity="0.35" />
+        <!-- 해 본체 -->
+        <circle cx="68" cy="48" r="24" fill="#ea6a47" />
+        <circle cx="68" cy="48" r="24" fill="url(#sunGlow)" />
+        <!-- 전통 구름 -->
+        <path d="M52 72C46 72 42 68 42 63C42 58.5 45.5 55 50 54.5C52 49 57.5 45 64 45C71.5 45 77.5 50.5 78.5 57.5C83 58 86.5 61.5 86.5 66C86.5 70 83 72 78.5 72H52Z" fill="#f3e7cf" fill-opacity="0.92" stroke="#c8a86b" stroke-width="1.2" />
+        <path d="M36 74C32 74 29 71.5 29 68.5C29 65.5 32 63.5 35.5 63.5H46" stroke="#d8b979" stroke-width="1.3" stroke-linecap="round" opacity="0.8" />
+      </svg>
+    </div>
+
+    <!-- 좌측 상단 은은한 구름 장식 -->
+    <div class="absolute top-36 left-2 w-20 h-12 pointer-events-none opacity-80" aria-hidden="true">
+      <svg viewBox="0 0 100 50" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <path d="M18 36C12 36 8 32.5 8 28C8 24 11.5 20.8 15.5 20.5C17.5 15 22.5 11.5 28.5 11.5C35.5 11.5 41 16.5 42 23C46 23.5 49 26.8 49 30.8C49 34 46 36 42 36H18Z" fill="#f3e7cf" fill-opacity="0.82" stroke="#c8a86b" stroke-width="1.1" />
+        <path d="M46 30H62C65 30 67 28 67 26" stroke="#d8b979" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+      </svg>
+    </div>
+
+    <!-- 외곽 이중 골드 테두리 프레임 -->
+    <div class="relative z-10 m-3 sm:m-4 border border-[#d8b979]/55 rounded-xl p-1">
+      <div class="relative border border-[#d8b979]/30 rounded-lg px-4 pt-7 pb-6 sm:px-6">
+
+        <!-- 네 모서리 전통 격자(단청) 장식 SVG -->
+        <!-- 좌상단 -->
+        <svg class="absolute top-1.5 left-1.5 w-6 h-6 text-[#d8b979]/75 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M1 12V1H12M1 6H6V1M6 6H10V10H6V6Z" />
+        </svg>
+        <!-- 우상단 -->
+        <svg class="absolute top-1.5 right-1.5 w-6 h-6 text-[#d8b979]/75 pointer-events-none transform scale-x-[-1]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M1 12V1H12M1 6H6V1M6 6H10V10H6V6Z" />
+        </svg>
+        <!-- 좌하단 -->
+        <svg class="absolute bottom-1.5 left-1.5 w-6 h-6 text-[#d8b979]/75 pointer-events-none transform scale-y-[-1]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M1 12V1H12M1 6H6V1M6 6H10V10H6V6Z" />
+        </svg>
+        <!-- 우하단 -->
+        <svg class="absolute bottom-1.5 right-1.5 w-6 h-6 text-[#d8b979]/75 pointer-events-none transform scale-[-1]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M1 12V1H12M1 6H6V1M6 6H10V10H6V6Z" />
+        </svg>
+
+        <!-- 1. 헤더 영역: 로고 + 부제목 + 전통 매듭 구분선 -->
+        <header class="text-center animate-fade-up">
+          <!--
+            [로고 교체 안내]
+            서버에 로고 이미지('0.GC녹십자아이메드(3).png')를 함께 업로드하신 경우,
+            아래 div 내부를 <img src="./0.GC녹십자아이메드(3).png" alt="GC녹십자아이메드" class="h-7 mx-auto brightness-0 invert" /> 등으로 교체하여 사용하실 수 있습니다.
+            (현재는 별도 이미지 파일 없이도 선명하게 보이도록 인라인 SVG 로고로 구현되어 있습니다.)
+          -->
+          <div class="inline-flex items-center justify-center gap-2 mb-1.5">
+            <!-- GC 십자 심볼 SVG -->
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="gcRed" x1="20" y1="2" x2="36" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e61e2a" />
+                  <stop offset="55%" stop-color="#f36f21" />
+                  <stop offset="100%" stop-color="#fdb913" />
+                </linearGradient>
+                <linearGradient id="gcGreen" x1="4" y1="18" x2="22" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#008c45" />
+                  <stop offset="55%" stop-color="#6cc24a" />
+                  <stop offset="100%" stop-color="#b7d93a" />
+                </linearGradient>
+              </defs>
+              <!-- 상단-우측 레드/오렌지/옐로우 십자 -->
+              <path d="M20 3C23.2 3 25.5 5.4 25.5 9.2V14.5H30.8C34.6 14.5 37 16.8 37 20C37 23.2 34.6 25.5 30.8 25.5H24C21.5 25.5 20 23.8 20 21.2V14.5H14.5V9.2C14.5 5.4 16.8 3 20 3Z" fill="url(#gcRed)" />
+              <!-- 좌측-하단 그린 십자 -->
+              <path d="M9.2 14.5H16C18.5 14.5 20 16.2 20 18.8V25.5H25.5V30.8C25.5 34.6 23.2 37 20 37C16.8 37 14.5 34.6 14.5 30.8V25.5H9.2C5.4 25.5 3 23.2 3 20C3 16.8 5.4 14.5 9.2 14.5Z" fill="url(#gcGreen)" />
+            </svg>
+            <span class="text-white font-bold text-lg tracking-tight">GC 녹십자아이메드</span>
+          </div>
+
+          <p class="text-[12px] text-[#d8b979]/90 font-medium tracking-wider">
+            2026-2027 GC녹십자아이메드 신년 연하장
+          </p>
+
+          <!-- 전통 매듭 구분선 SVG -->
+          <div class="flex items-center justify-center gap-3 my-4" aria-hidden="true">
+            <div class="h-px flex-1 bg-gradient-to-r from-transparent via-[#d8b979]/50 to-[#d8b979]/80"></div>
+            <svg class="w-10 h-5 text-[#e5c886]" viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 12C20 6 12 6 12 11C12 15 19 15 24 12Z" />
+              <path d="M24 12C28 6 36 6 36 11C36 15 29 15 24 12Z" />
+              <path d="M24 12L17 20M24 12L31 20" />
+              <circle cx="24" cy="12" r="2.2" fill="#e5c886" />
+            </svg>
+            <div class="h-px flex-1 bg-gradient-to-l from-transparent via-[#d8b979]/50 to-[#d8b979]/80"></div>
+          </div>
+        </header>
+
+        <!-- 2. 메인 타이틀 인사말 -->
+        <section class="text-center mb-6 animate-fade-up-delay-1">
+          <h1 class="font-serif-kr font-bold text-[26px] sm:text-[29px] leading-[1.38] text-gold-gradient drop-shadow-sm">
+            2026, 함께 만든 한 해.<br />
+            새해 복 많이 받으십시오
+          </h1>
+          <p class="mt-2.5 text-[12.5px] sm:text-[13px] text-[#e7dec8] font-normal tracking-tight">
+            GC녹십자아이메드 임직원 여러분께 전하는 김상만 대표원장 신년 인사
+          </p>
+        </section>
+
+        <!-- 3. 인터랙티브 영상 플레이어 프레임 -->
+        <section class="relative mb-9 animate-fade-up-delay-2">
+          <!-- 16:9 반응형 비디오 컨테이너 -->
+          <div class="relative w-full aspect-video rounded-xl overflow-hidden border-2 border-[#d8b979]/85 bg-[#0a1628] shadow-[0_12px_28px_rgba(0,0,0,0.5)]">
+
+            <!--
+              [유튜브 영상 변경 방법]
+              아래 data-youtube-id 값만 바꾸면 됩니다. (유튜브 주소에서 watch?v= 뒤의 11자리)
+              재생을 누르면 새 창 없이 이 자리에 유튜브 플레이어가 열립니다.
+
+              [웹 주소가 아니라 파일로 직접 열 때]
+              유튜브가 재생을 막으므로(오류 153), 같은 폴더에 있는 data-local-video 파일을 대신 재생합니다.
+            -->
+            <div id="videoFrame" class="absolute inset-0" data-youtube-id="ZGK2n2h-UqA" data-local-video="연말 및 새해 인사 영상.mp4">
+              <img id="videoPoster" class="w-full h-full object-cover" alt="" />
+            </div>
+
+            <!-- 재생 전 표지 오버레이 (제목 라벨 + 중앙 재생 아이콘) -->
+            <div
+              id="videoOverlay"
+              class="absolute inset-0 bg-gradient-to-b from-[#0a182d]/65 via-[#0a182d]/20 to-[#0a182d]/55 flex flex-col items-center justify-center cursor-pointer transition-opacity duration-300"
+              role="button"
+              tabindex="0"
+              aria-label="새해 인사 영상 재생"
+            >
+              <!-- 좌상단 영상 타이틀 라벨 -->
+              <div class="absolute top-2.5 left-3 right-3 flex items-center justify-between pointer-events-none">
+                <span class="text-[11px] sm:text-[12px] text-white/95 font-medium bg-[#0d1f3a]/70 backdrop-blur-sm px-2.5 py-1 rounded-md border border-[#d8b979]/30">
+                  GC녹십자아이메드 | 김상만 대표원장 새해 인사
+                </span>
+              </div>
+
+              <!-- 중앙 원형 재생 버튼 -->
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/20 backdrop-blur-md border border-white/70 flex items-center justify-center shadow-lg transition-transform duration-200 hover:scale-105">
+                <svg class="w-7 h-7 text-white translate-x-0.5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- 영상 하단 중앙 겹침 골드 버튼 -->
+          <div id="playBtnWrap" class="flex justify-center -mt-5 relative z-20">
+            <button
+              id="playToggleBtn"
+              type="button"
+              class="btn-gold inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13.5px] font-bold tracking-tight cursor-pointer"
+            >
+              <svg id="btnPlayIcon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5.14v14l11-7-11-7z" />
+              </svg>
+              <span id="btnLabel">새해 인사 영상 재생하기</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 4. 한지 편지지 메시지 카드 -->
+        <section class="relative animate-fade-up-delay-3">
+          <!-- 우측 상단 날아오르는 학 장식 SVG -->
+          <div class="absolute -top-6 -right-2 w-14 h-14 pointer-events-none z-20" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow">
+              <path d="M12 36C20 34 26 30 33 23C38 18 44 13 52 12C46 18 42 25 38 31C44 29 50 28 56 30C47 34 39 36 31 37C24 38 18 39 12 36Z" fill="#f7f4eb" stroke="#b89248" stroke-width="1" />
+              <path d="M35 28C32 23 26 16 18 14C22 20 25 26 28 31" fill="#ffffff" stroke="#b89248" stroke-width="1" />
+              <circle cx="14" cy="35" r="1.2" fill="#d94e3b" />
+            </svg>
+          </div>
+
+          <!-- 좌측 하단 소나무 가지 장식 SVG -->
+          <div class="absolute -bottom-4 -left-3 w-20 h-16 pointer-events-none z-20" aria-hidden="true">
+            <svg viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <path d="M4 58C18 52 32 45 48 36" stroke="#7c5c3e" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M24 49C30 52 38 54 46 52" stroke="#7c5c3e" stroke-width="1.8" stroke-linecap="round" />
+              <ellipse cx="48" cy="33" rx="14" ry="6" fill="#4f7c59" stroke="#d8b979" stroke-width="0.8" />
+              <ellipse cx="32" cy="40" rx="11" ry="5" fill="#3d6647" stroke="#d8b979" stroke-width="0.8" />
+              <ellipse cx="49" cy="50" rx="12" ry="5" fill="#4f7c59" stroke="#d8b979" stroke-width="0.8" />
+            </svg>
+          </div>
+
+          <!-- 편지지 본체 -->
+          <div class="hanji-card relative rounded-xl p-2 text-[#1e293b]">
+            <div class="relative border border-[#d2b478]/65 rounded-lg px-5 py-7 sm:px-7 sm:py-8">
+              <!-- 편지지 내부 모서리 장식 -->
+              <span class="absolute top-1.5 left-1.5 w-3.5 h-3.5 border-t-2 border-l-2 border-[#c8a662]/70"></span>
+              <span class="absolute top-1.5 right-1.5 w-3.5 h-3.5 border-t-2 border-r-2 border-[#c8a662]/70"></span>
+              <span class="absolute bottom-1.5 left-1.5 w-3.5 h-3.5 border-b-2 border-l-2 border-[#c8a662]/70"></span>
+              <span class="absolute bottom-1.5 right-1.5 w-3.5 h-3.5 border-b-2 border-r-2 border-[#c8a662]/70"></span>
+
+              <div class="font-serif-kr text-center text-[14.5px] sm:text-[15.5px] leading-[1.9] text-[#1f2937] space-y-4 break-keep">
+                <p class="font-bold text-[#102340] text-[15.5px] sm:text-[16.5px]">
+                  존경하는 GC녹십자아이메드 임직원 여러분,
+                </p>
+
+                <p>
+                  올 한 해 동안 보여주신 열정과 헌신에 깊이 감사드립니다.<br />
+                  새벽부터 각자의 자리에서 힘써주신 여러분의 노력이 모여<br />
+                  2026년 한 해를 훌륭한 성과로 마무리할 수 있었습니다.
+                </p>
+
+                <p>
+                  다가오는 2027년 정미년 새해에도<br />
+                  더욱 건강하시고, 가정에 행복이 가득하기를 소망합니다.
+                </p>
+
+                <p class="font-bold text-[#102340]">
+                  새해 복 많이 받으십시오.
+                </p>
+
+                <div class="pt-2">
+                  <p class="font-bold text-[#102340] text-[15px] sm:text-[16px] tracking-wide">
+                    GC녹십자아이메드 대표원장 김상만 드림
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. 푸터 영역 -->
+        <footer class="mt-7 text-center">
+          <div class="flex items-center justify-center gap-2.5 mb-2.5" aria-hidden="true">
+            <div class="h-px w-12 bg-[#d8b979]/35"></div>
+            <svg class="w-4 h-4 text-[#d8b979]/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" />
+            </svg>
+            <div class="h-px w-12 bg-[#d8b979]/35"></div>
+          </div>
+          <p class="text-[11px] text-[#d8b979]/65 tracking-wider">
+            &copy; 2026-2027 GC녹십자아이메드
+          </p>
+        </footer>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- 안내 메시지 토스트 (alert 대신 사용) -->
+  <div
+    id="toastBox"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-[#102340]/95 border border-[#d8b979]/70 text-[#fbf8f0] text-xs shadow-xl opacity-0 pointer-events-none transition-opacity duration-300 text-center max-w-[90vw]"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <script>
+    (function () {
+      const videoFrame = document.getElementById('videoFrame');
+      const poster = document.getElementById('videoPoster');
+      const overlay = document.getElementById('videoOverlay');
+      const playBtnWrap = document.getElementById('playBtnWrap');
+      const playToggleBtn = document.getElementById('playToggleBtn');
+      const btnLabel = document.getElementById('btnLabel');
+      const btnPlayIcon = document.getElementById('btnPlayIcon');
+      const toastBox = document.getElementById('toastBox');
+
+      const VIDEO_ID = videoFrame.dataset.youtubeId;
+      const isWebPage = location.protocol === 'http:' || location.protocol === 'https:';
+
+      let frameContent = null;  // 표지 위에 열려 있는 플레이어 요소 (유튜브 iframe 또는 영상 파일)
+      let player = null;        // 재생 제어 객체 (준비된 뒤에만 값이 있음)
+      let isPlaying = false;
+      let toastTimer = null;
+
+      // 썸네일: 고화질이 없으면 유튜브가 120px짜리 빈 이미지를 주므로 기본 화질로 대체
+      const thumb = (name) => 'https://i.ytimg.com/vi/' + VIDEO_ID + '/' + name + '.jpg';
+      function useFallbackPoster() {
+        poster.onload = null;
+        poster.onerror = () => { poster.style.display = 'none'; };
+        poster.src = thumb('hqdefault');
+      }
+      poster.onload = () => { if (poster.naturalWidth <= 120) useFallbackPoster(); };
+      poster.onerror = useFallbackPoster;
+      poster.src = thumb('maxresdefault');
+
+      // 부드러운 알림 메시지 표시 함수
+      function showToast(message) {
+        toastBox.textContent = message;
+        toastBox.classList.remove('opacity-0');
+        toastBox.classList.add('opacity-100');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBox.classList.remove('opacity-100');
+          toastBox.classList.add('opacity-0');
+        }, 5000);
+      }
+
+      // 재생/일시정지 버튼 표시 업데이트
+      function updatePlayUI(playing) {
+        isPlaying = playing;
+        btnLabel.textContent = playing ? '영상 일시정지' : '새해 인사 영상 재생하기';
+        btnPlayIcon.innerHTML = playing
+          ? '<path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z" />'
+          : '<path d="M8 5.14v14l11-7-11-7z" />';
+      }
+
+      // 표지(썸네일) 상태 <-> 플레이어 상태 전환
+      function setPlayerOpen(open) {
+        overlay.classList.toggle('opacity-0', open);
+        overlay.classList.toggle('pointer-events-none', open);
+        overlay.tabIndex = open ? -1 : 0;
+        // 재생 중에는 골드 버튼이 유튜브 조작 막대를 가리지 않도록 영상 아래로 내림
+        playBtnWrap.classList.toggle('-mt-5', !open);
+        playBtnWrap.classList.toggle('mt-3', open);
+        // 유튜브와 연결되기 전에는 버튼이 동작할 수 없으므로 잠시 숨김
+        playToggleBtn.classList.toggle('invisible', open);
+      }
+
+      // 파일로 직접 열었을 때: 같은 폴더의 영상 파일을 연하장 안에서 재생
+      function openLocalVideo() {
+        const fileName = videoFrame.dataset.localVideo;
+        const video = document.createElement('video');
+        video.className = 'absolute inset-0 w-full h-full bg-black';
+        video.controls = true;
+        video.playsInline = true;
+        video.addEventListener('play', () => updatePlayUI(true));
+        video.addEventListener('pause', () => updatePlayUI(false));
+        video.addEventListener('ended', closePlayer);
+        video.addEventListener('error', () => {
+          if (frameContent !== video) return;
+          const notice = document.createElement('div');
+          notice.className = 'absolute inset-0 flex items-center justify-center p-5 text-center text-[13px] leading-relaxed text-[#fbf8f0] bg-[#0a1628] break-keep';
+          notice.textContent = '파일로 직접 열면 유튜브 영상을 재생할 수 없습니다. 웹 주소(https)로 접속하시거나, 이 파일과 같은 폴더에 "' + fileName + '" 파일을 넣어 주세요.';
+          video.replaceWith(notice);
+          frameContent = notice;
+          player = null;
+          playToggleBtn.classList.add('invisible');
+        });
+        video.src = './' + encodeURIComponent(fileName);
+
+        frameContent = video;
+        videoFrame.appendChild(video);
+        setPlayerOpen(true);
+        player = {
+          playVideo: () => video.play().catch(() => {}),
+          pauseVideo: () => video.pause(),
+          destroy: () => video.pause()
+        };
+        playToggleBtn.classList.remove('invisible');
+        player.playVideo();
+      }
+
+      // 연하장 안에 유튜브 플레이어를 열고 바로 재생
+      function openPlayer() {
+        if (!isWebPage) {
+          openLocalVideo();
+          return;
+        }
+
+        const params = new URLSearchParams({
+          autoplay: '1', playsinline: '1', rel: '0', hl: 'ko', enablejsapi: '1', origin: location.origin
+        });
+
+        const iframe = document.createElement('iframe');
+        iframe.className = 'absolute inset-0 w-full h-full';
+        iframe.title = 'GC녹십자아이메드 김상만 대표원장 새해 인사 영상';
+        iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin'; // 없으면 유튜브 오류 153 발생
+        iframe.src = 'https://www.youtube.com/embed/' + VIDEO_ID + '?' + params;
+        frameContent = iframe;
+        videoFrame.appendChild(iframe);
+
+        setPlayerOpen(true);
+        connectPlayer();
+      }
+
+      // 재생이 끝나면 표지로 되돌림 (추천 영상 화면이 남지 않도록)
+      function closePlayer() {
+        if (player) player.destroy();
+        if (frameContent) frameContent.remove();
+        player = null;
+        frameContent = null;
+        setPlayerOpen(false);
+        updatePlayUI(false);
+      }
+
+      // 골드 버튼과 유튜브 플레이어의 재생 상태를 연결
+      function connectPlayer() {
+        if (!frameContent || player || !(window.YT && window.YT.Player)) return;
+        const connecting = new window.YT.Player(frameContent, {
+          events: {
+            onReady: () => {
+              player = connecting;
+              playToggleBtn.classList.remove('invisible');
+            },
+            onStateChange: (e) => {
+              const state = window.YT.PlayerState;
+              if (e.data === state.PLAYING) updatePlayUI(true);
+              else if (e.data === state.PAUSED) updatePlayUI(false);
+              else if (e.data === state.ENDED) closePlayer();
+            },
+            onError: () => {
+              showToast('영상을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.');
+            }
+          }
+        });
+      }
+
+      function togglePlayback() {
+        if (!frameContent) openPlayer();
+        else if (!player) return;
+        else if (isPlaying) player.pauseVideo();
+        else player.playVideo();
+      }
+
+      overlay.addEventListener('click', togglePlayback);
+      overlay.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          togglePlayback();
+        }
+      });
+      playToggleBtn.addEventListener('click', togglePlayback);
+
+      // 유튜브 제어 API 로드 (차단되어도 영상 재생 자체는 가능)
+      window.onYouTubeIframeAPIReady = connectPlayer;
+      if (isWebPage) {
+        const apiScript = document.createElement('script');
+        apiScript.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(apiScript);
+      }
+    })();
+  </script>
+</body>
+</html>
