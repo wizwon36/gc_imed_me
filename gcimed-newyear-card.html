@@ -48,6 +48,14 @@
       background-clip: text;
     }
 
+    /* 해 장식: 좁은 휴대폰에서는 부제목 글자와 겹치지 않게 작아짐 (430px 이상은 원래 크기 112px) */
+    .sun-deco {
+      --sun: clamp(40px, calc(64px + (100vw - 360px) * 0.66), 112px);
+      width: var(--sun);
+      height: var(--sun);
+      top: calc(93px - var(--sun) * 0.4);
+    }
+
     /* 골드 버튼 스타일 */
     .btn-gold {
       background: linear-gradient(180deg, #f0d799 0%, #d2ae66 100%);
@@ -120,7 +128,7 @@
     <div class="wave-pattern absolute inset-0 pointer-events-none"></div>
 
     <!-- 상단 우측 떠오르는 해 & 전통 구름 장식 (Inline SVG) -->
-    <div class="absolute top-12 right-3 w-28 h-28 pointer-events-none opacity-95 animate-float" aria-hidden="true">
+    <div class="sun-deco absolute right-3 pointer-events-none opacity-95 animate-float" aria-hidden="true">
       <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
         <defs>
           <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
@@ -224,8 +232,9 @@
             2026, 함께 만든 한 해.<br />
             새해 복 많이 받으십시오
           </h1>
-          <p class="mt-2.5 text-[12.5px] sm:text-[13px] text-[#e7dec8] font-normal tracking-tight">
-            GC녹십자아이메드 임직원 여러분께 전하는 김상만 대표원장 신년 인사
+          <p class="mt-2.5 text-[12.5px] sm:text-[13px] text-[#e7dec8] font-normal tracking-tight break-keep">
+            <span class="inline-block">GC녹십자아이메드 임직원 여러분께 전하는</span>
+            <span class="inline-block">김상만 대표원장 신년 인사</span>
           </p>
         </section>
 
@@ -316,29 +325,31 @@
               <span class="absolute bottom-1.5 left-1.5 w-3.5 h-3.5 border-b-2 border-l-2 border-[#c8a662]/70"></span>
               <span class="absolute bottom-1.5 right-1.5 w-3.5 h-3.5 border-b-2 border-r-2 border-[#c8a662]/70"></span>
 
-              <div class="font-serif-kr text-center text-[14.5px] sm:text-[15.5px] leading-[1.9] text-[#1f2937] space-y-4 break-keep">
+              <div class="font-serif-kr text-left text-[14.5px] sm:text-[15.5px] leading-[1.9] text-[#1f2937] space-y-4 break-keep">
                 <p class="font-bold text-[#102340] text-[15.5px] sm:text-[16.5px]">
-                  존경하는 GC녹십자아이메드 임직원 여러분,
+                  <span class="inline-block">존경하는 GC녹십자아이메드</span>
+                  <span class="inline-block">임직원 여러분,</span>
                 </p>
 
                 <p>
-                  올 한 해 동안 보여주신 열정과 헌신에 깊이 감사드립니다.<br />
-                  새벽부터 각자의 자리에서 힘써주신 여러분의 노력이 모여<br />
-                  2026년 한 해를 훌륭한 성과로 마무리할 수 있었습니다.
+                  올 한 해 동안 보여주신 열정과 헌신에 깊이&nbsp;감사드립니다.
+                  새벽부터 각자의 자리에서 힘써주신 여러분의 노력이 모여
+                  2026년&nbsp;한&nbsp;해를 훌륭한 성과로 마무리할&nbsp;수&nbsp;있었습니다.
                 </p>
 
                 <p>
-                  다가오는 2027년 정미년 새해에도<br />
-                  더욱 건강하시고, 가정에 행복이 가득하기를 소망합니다.
+                  다가오는 2027년 정미년 새해에도
+                  더욱 건강하시고, 가정에 행복이 가득하기를&nbsp;소망합니다.
                 </p>
 
                 <p class="font-bold text-[#102340]">
                   새해 복 많이 받으십시오.
                 </p>
 
-                <div class="pt-2">
+                <div class="pt-2 text-right">
                   <p class="font-bold text-[#102340] text-[15px] sm:text-[16px] tracking-wide">
-                    GC녹십자아이메드 대표원장 김상만 드림
+                    <span class="inline-block">GC녹십자아이메드</span>
+                    <span class="inline-block">대표원장 김상만 드림</span>
                   </p>
                 </div>
               </div>
